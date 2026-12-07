@@ -22,9 +22,9 @@ alt="68747470733a2f2f692e706f7374696d672e63632f6662344a7a42424d2f494d475f3135343
 
 <p><samp>$\color{#fa0000}{\text{  ‎ ‎  ‎ ‎ ‎ ‎  ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎  ‎ ‎ ‎my cool friends:}}$</samp></p>
 
-<p><samp>$\color{#fa0000}{\text{‎ @anon-chan‎ ‎ ♡‎ ‎ ‎ ‎ ‎}}$</samp></p>
+<p><samp>$\color{#fa0000}{\text{‎ @turntechstupid‎ ‎ ♡‎ ‎ ‎ ‎ ‎}}$</samp></p>
 
-<p><samp>$\color{#fa0000}{\text{‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎  ‎     ♡ ‎ @turntechstupid}}$</samp></p>
+<p><samp>$\color{#fa0000}{\text{‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎  ‎     ♡ ‎ @anon-chan}}$</samp></p>
 
 </td>
 
